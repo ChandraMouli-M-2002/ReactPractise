@@ -5,12 +5,13 @@ const ProductList = () => {
     let[Products, setProducts]=useState([]);
 
     useEffect(()=>{
-        fetch("http://localhost:4000/products",{method:"GET"})
+        fetch("http://localhost:5000/products",{method:"GET"})
         .then((response)=>{return response.json()})
         .then((data)=>{setProducts(data)})
     },[]);
 
     // console.log(Products,"df");
+    //json-server --watch db.json --port 5000  
   return (
     <div>
         <h1>ProductList</h1>

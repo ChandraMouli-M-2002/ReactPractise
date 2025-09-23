@@ -6,10 +6,16 @@ import Crud from './components/crud.jsx';
 
 import SampleRoute from './components/SampleRoute.jsx';
 
+import OptimizeCrud from './optimizecrud/parentItem.jsx';
+
+import Sample from './practise.jsx'
+
 createRoot(document.getElementById('root')).render(
   <StrictMode>
     {/* <App /> */}
     {/* <Crud/> */}
-    <SampleRoute/>
+    {/* <SampleRoute/> */}
+    {/* <OptimizeCrud/> */}
+    <Sample/>
   </StrictMode>,
 )
